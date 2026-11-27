@@ -77,6 +77,18 @@
     },
     "tab_size": 4,
     "terminal": {
+        "font_family": "CommitMonoGyratina",
+        "font_fallbacks": [
+            "Symbols Nerd Font Mono",
+        ],
+        "font_features": {
+            "calt": true,
+            "ss01": true,
+            "ss02": true,
+            "ss03": true,
+            "ss04": true,
+            "ss05": true
+        },
         "working_directory": "current_project_directory",
         "font_weight": 450.0,
         "button": true,
@@ -84,7 +96,13 @@
         "dock": "bottom",
         "cursor_shape": "bar",
         "blinking": "on",
-        "shell": "system",
+        "shell": {
+            "with_arguments": {
+                "program": "/bin/zsh",
+                "args": ["-i"]
+            }
+        }
+
     },
     "disable_ai": true,
     "edit_predictions": {

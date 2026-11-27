@@ -1,11 +1,17 @@
 {
+  "agentMode": "",
   "colorScheme": "dark",
-  "enableTelemetry": false,
+  "model": "Gemini 4 Hydrogen (Medium)",
   "showFeedbackSurvey": false,
   "showTips": false,
   "trustedWorkspaces": [
     "/var/home/v/Coding/Python/project-OGM",
     "/var/home/v/Coding/Just/morros",
-    "/var/home/v/Coding/Just/ValkyriaOS"
-  ]
+    "/var/home/v/Coding/Just/ValkyriaOS",
+    "/var/home/v/Coding/MyWebsite/valerioditommaso",
+    "/var/home/v/Coding/MyWebsite/valerioditommaso.dev",
+    "/var/home/v/Coding/gyratina",
+    "/var/home/v/Valeriottide/Sistema/Scripts/QuickAdd"
+  ],
+  "verbosity": "low"
 }
