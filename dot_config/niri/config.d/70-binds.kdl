@@ -34,7 +34,7 @@ binds {
 
     Mod+T { spawn "ghostty"; }
     Mod+Return { spawn "ghostty"; }
-    Mod+B { spawn "zen"; }
+    Mod+B { spawn "flatpak" "run" "app.zen_browser.zen"; }
     Super+E { spawn "nautilus"; }
 
     // ═══════════════════════════════════════════════════════════════════════
@@ -101,8 +101,10 @@ binds {
 
     Mod+Left  { focus-column-left; }
     Mod+Right { focus-column-right; }
-    Mod+Up    { focus-window-up; }
-    Mod+Down  { focus-window-down; }
+
+    Mod+Page_Up    { focus-window-up; }
+    Mod+Page_Down  { focus-window-down; }
+
     Mod+H     { focus-column-left; }
     Mod+J     { focus-window-down; }
     Mod+K     { focus-window-up; }
@@ -139,8 +141,8 @@ binds {
     // Focus the monitor in the given direction.
     Mod+Ctrl+Left  { focus-monitor-left; }
     Mod+Ctrl+Right { focus-monitor-right; }
-    Mod+Ctrl+Up    { focus-monitor-up; }
-    Mod+Ctrl+Down  { focus-monitor-down; }
+    Mod+Ctrl+Page_Up   { focus-monitor-up; }
+    Mod+Ctrl+Page_Down { focus-monitor-down; }
 
     Mod+Ctrl+H  { focus-monitor-left; }
     Mod+Ctrl+L { focus-monitor-right; }
@@ -188,10 +190,11 @@ binds {
     Mod+Ctrl+9 { move-column-to-workspace 9; }
 
     // Navigate workspaces sequentially (useful with dynamic workspaces).
-    Mod+Page_Down { focus-workspace-down; }
-    Mod+Page_Up   { focus-workspace-up; }
-    Mod+Ctrl+Page_Down { move-column-to-workspace-down; }
-    Mod+Ctrl+Page_Up   { move-column-to-workspace-up; }
+    Mod+Up    { focus-workspace-up; }
+    Mod+Down  { focus-workspace-down; }
+
+    Mod+Ctrl+Down { move-column-to-workspace-down; }
+    Mod+Ctrl+Up   { move-column-to-workspace-up; }
 
     // Reorder workspaces.
     // Mod+Shift+Page_Down { move-workspace-down; }
