@@ -5,14 +5,14 @@ layout {
     background-color "transparent"
 
     focus-ring {
-        active-color   "#a0d49b"
-        inactive-color "#8c9388"
+        active-color   "#d9bafa"
+        inactive-color "#958e98"
         urgent-color   "#ffb4ab"
     }
 
     border {
-        active-color   "#a0d49b"
-        inactive-color "#8c9388"
+        active-color   "#d9bafa"
+        inactive-color "#958e98"
         urgent-color   "#ffb4ab"
     }
 
@@ -21,19 +21,19 @@ layout {
     }
 
     tab-indicator {
-        active-color   "#a0d49b"
-        inactive-color "#8c9388"
+        active-color   "#d9bafa"
+        inactive-color "#958e98"
         urgent-color   "#ffb4ab"
     }
 
     insert-hint {
-        color "#a0d49b80"
+        color "#d9bafa80"
     }
 }
 
 recent-windows {
     highlight {
-        active-color   "#235024"
+        active-color   "#553b71"
         urgent-color   "#ffb4ab"
     }
 }
