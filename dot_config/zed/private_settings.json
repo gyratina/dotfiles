@@ -98,6 +98,7 @@
         "blinking": "on",
         "shell": {
             "with_arguments": {
+                "title_override": "test",
                 "program": "/bin/zsh",
                 "args": ["-i"]
             }
@@ -118,7 +119,7 @@
         "trust_all_worktrees": true,
     },
     "icon_theme": {
-        "mode": "system",
+        "mode": "dark",
         "light": "Warm Charmed Icons",
         "dark": "Warm Charmed Icons",
     },
@@ -126,7 +127,7 @@
     "ui_font_size": 16.0,
     "buffer_font_size": 16.0,
     "theme": {
-        "mode": "system",
+        "mode": "dark",
         "light": "One Dark Pro Glass",
         "dark": "One Dark Pro Glass"
     },

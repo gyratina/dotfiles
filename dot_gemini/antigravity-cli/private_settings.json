@@ -1,5 +1,4 @@
 {
-  "agentMode": "",
   "colorScheme": "dark",
   "model": "Gemini 4 Hydrogen (Medium)",
   "showFeedbackSurvey": false,
@@ -11,7 +10,8 @@
     "/var/home/v/Coding/MyWebsite/valerioditommaso",
     "/var/home/v/Coding/MyWebsite/valerioditommaso.dev",
     "/var/home/v/Coding/gyratina",
-    "/var/home/v/Valeriottide/Sistema/Scripts/QuickAdd"
+    "/var/home/v/Valeriottide/Sistema/Scripts/QuickAdd",
+    "/var/home/v/.config/niri"
   ],
   "verbosity": "low"
 }
