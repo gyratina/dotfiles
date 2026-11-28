@@ -22,9 +22,10 @@
 //spawn-at-startup "bash" "-c" "wl-paste --type image --watch cliphist store &"
 
 // Polkit authentication agent — needed for GUI sudo prompts (software install,
-// disk mount, etc.). iNiR's setup auto-detects which agent is installed and
-// patches this line accordingly (KDE, GNOME, MATE, LXQt, or lxpolkit).
-//spawn-at-startup "/usr/libexec/kf6/polkit-kde-authentication-agent-1"
+// disk mount, etc.). ValkyriaOS ships lxpolkit.
+spawn-at-startup "dbus-update-activation-environment" "--systemd" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP=niri"
+spawn-at-startup "gnome-keyring-daemon" "--start" "--components=secrets,pkcs11,ssh"
+spawn-sh-at-startup "lxpolkit"
 
 //spawn-at-startup "bash" "-c" "export XDG_CACHE_HOME=/home/marco/.cache && noctalia-shell"
 
