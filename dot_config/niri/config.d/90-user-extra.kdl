@@ -37,6 +37,7 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 cursor {
+    xcursor-theme "McMojave-cursors"
     xcursor-size 24
 }
 
@@ -51,6 +52,14 @@ window-rule {
 window-rule {
     background-effect {
         blur true
+        xray false
+    }
+}
+
+layer-rule {
+    match namespace="^dms:"
+    background-effect {
+        xray false
     }
 }
 
