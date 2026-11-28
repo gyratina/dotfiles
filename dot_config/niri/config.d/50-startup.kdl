@@ -22,9 +22,8 @@
 //spawn-at-startup "bash" "-c" "wl-paste --type image --watch cliphist store &"
 
 // Polkit authentication agent — needed for GUI sudo prompts (software install,
-// disk mount, etc.). ValkyriaOS ships lxpolkit.
+// disk mount, etc.). ValkyriaOS ships lxpolkit (secrets are handled by oo7-daemon on Fedora 45+).
 spawn-at-startup "dbus-update-activation-environment" "--systemd" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP=niri"
-spawn-at-startup "gnome-keyring-daemon" "--start" "--components=secrets,pkcs11,ssh"
 spawn-sh-at-startup "lxpolkit"
 
 //spawn-at-startup "bash" "-c" "export XDG_CACHE_HOME=/home/marco/.cache && noctalia-shell"
