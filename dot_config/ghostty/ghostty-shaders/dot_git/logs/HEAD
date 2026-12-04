@@ -1,1 +1,3 @@
 0000000000000000000000000000000000000000 aa6121ba2ddd5251ac75b92729c758fe41256e55 gyratina <valerio26.ditommaso@proton.me> 1772033153 +0000	clone: from https://github.com/0xhckr/ghostty-shaders.git
+aa6121ba2ddd5251ac75b92729c758fe41256e55 951694748dda518144ecb847476b03fdab98ccec gyratina <valerio.ditommaso@etik.com> 1796332480 +0100	commit: Delete cursor_blaze.glsl
+951694748dda518144ecb847476b03fdab98ccec aa6121ba2ddd5251ac75b92729c758fe41256e55 gyratina <valerio.ditommaso@etik.com> 1796332509 +0100	reset: moving to HEAD^
