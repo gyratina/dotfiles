@@ -13,6 +13,8 @@
     "buffer_line_height": "comfortable",
     "buffer_font_weight": 500.0,
     "title_bar": {
+        "open_menus_on_hover": false,
+        "button_layout": "",
         "show_branch_status_icon": false,
     },
     "search": {
