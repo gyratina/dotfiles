@@ -46,6 +46,7 @@ fi
 alias ls="eza --icons --git"
 alias cd="z"
 alias whereami="pwd"
+alias whoami="fastfetch"
 alias cl="clear"
 alias zed="zeditor"
 
