@@ -69,3 +69,9 @@ blur {
    noise 0.10      // grain overlay (default: 0.02)
    saturation 2.50 // color saturation boost (default: 1.5)
 }
+
+binds {
+    Mod+apostrophe repeat=false hotkey-overlay-title="Toggle Touchpad DWT (Gaming/Normale)" {
+        spawn "/var/home/v/.local/bin/niri-nodwt" "--toggle"
+    }
+}

@@ -58,3 +58,6 @@ include "dms/input.kdl"
 include "dms/outputs.kdl"
 include "dms/windowrules.kdl"
 include "dms/wpblur.kdl"
+
+// ── Dynamic touchpad profile (symlink -> config.d/touchpad-profiles/*.kdl) ──
+include "config.d/95-touchpad-mode.kdl"
